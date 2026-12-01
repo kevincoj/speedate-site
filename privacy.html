@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Speedate Privacy Policy</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <h1>Privacy policy</h1>
+  <p class="muted">Speedate · Effective December 1, 2026</p>
+
+  <p>Speedate is a Mac app that adds events you type to your calendar. It has no server, no accounts of its own,
+  no analytics and no advertising. This page explains exactly what it touches.</p>
+
+  <h2>What stays on your Mac</h2>
+  <ul>
+    <li><strong>What you type</strong> is read on your Mac to find the title, date, time and place.</li>
+    <li><strong>Events waiting to be sent</strong> (for example while you’re offline) are kept in a file in your
+      Mac user account until they’re sent, or until you discard them.</li>
+    <li><strong>Your settings</strong> (which calendar to use, your shortcuts) are stored on your Mac.</li>
+    <li><strong>Your Google sign-in</strong> is stored only in your Mac’s Keychain.</li>
+  </ul>
+
+  <h2>What is sent, and to whom</h2>
+  <p>Only the event you confirm is sent, and only to the calendar you chose:</p>
+  <ul>
+    <li><strong>Google Calendar:</strong> the event’s title, start and end time, location, and a note containing the
+      text you typed are sent directly from your Mac to Google’s Calendar API. Speedate also asks Google for your list
+      of calendars so you can pick one; the account email Google shows as your main calendar’s name is used only to
+      show which account is signed in.</li>
+    <li><strong>Apple Calendar:</strong> the same details are saved through macOS’s Calendar, which syncs them however
+      you’ve set it up (for example to iCloud).</li>
+  </ul>
+  <p>Nothing is sent to the developer or to anyone else. Speedate doesn’t read, copy or keep your existing events.</p>
+
+  <h2>Google user data</h2>
+  <p>Speedate requests two Google permissions: <em>see the list of calendars you’re subscribed to</em> and
+  <em>view and edit events on calendars you own</em>. They’re used only to show your calendars in Settings, add
+  the events you confirm, and delete an event when you click Undo right after adding it.</p>
+  <p>Speedate’s use and transfer of information received from Google APIs adheres to the
+  <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>,
+  including the Limited Use requirements. Google user data is not sold, not used for advertising, not used to train
+  AI models, and not transferred to anyone.</p>
+
+  <h2>Removing access and data</h2>
+  <ul>
+    <li>In Speedate’s Settings, <strong>Sign out</strong> revokes Speedate’s access with Google and deletes the
+      sign-in from your Keychain.</li>
+    <li>You can also remove access at any time at
+      <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</li>
+    <li>Deleting the app and its folder in <em>~/Library/Application Support/Speedate</em> removes everything
+      Speedate stored on your Mac. Events already added to your calendar stay there until you delete them.</li>
+  </ul>
+
+  <h2>Changes and contact</h2>
+  <p>If this policy changes, this page will be updated and its date changed. Questions:
+  <a href="https://github.com/kevincoj/speedate-site/issues">open an issue on GitHub</a>.</p>
+
+  <nav>
+    <a href="index.html">Speedate home</a>
+  </nav>
+</main>
+</body>
+</html>
