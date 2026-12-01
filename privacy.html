@@ -19,7 +19,8 @@
     <li><strong>What you type</strong> is read on your Mac to find the title, date, time and place.</li>
     <li><strong>Events waiting to be sent</strong> (for example while you’re offline) are kept in a file in your
       Mac user account until they’re sent, or until you discard them.</li>
-    <li><strong>Your settings</strong> (which calendar to use, your shortcuts) are stored on your Mac.</li>
+    <li><strong>Your settings</strong> (which calendar to use, your shortcuts, and the email of the signed-in Google
+      account) are stored in Speedate’s preferences on your Mac.</li>
     <li><strong>Your Google sign-in</strong> is stored only in your Mac’s Keychain.</li>
   </ul>
 
@@ -28,8 +29,8 @@
   <ul>
     <li><strong>Google Calendar:</strong> the event’s title, start and end time, location, and a note containing the
       text you typed are sent directly from your Mac to Google’s Calendar API. Speedate also asks Google for your list
-      of calendars so you can pick one; the account email Google shows as your main calendar’s name is used only to
-      show which account is signed in.</li>
+      of calendars so you can pick one. Google identifies your main calendar by your account email; Speedate stores
+      that email on your Mac only to show which account is signed in.</li>
     <li><strong>Apple Calendar:</strong> the same details are saved through macOS’s Calendar, which syncs them however
       you’ve set it up (for example to iCloud).</li>
   </ul>
@@ -50,8 +51,10 @@
       sign-in from your Keychain.</li>
     <li>You can also remove access at any time at
       <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</li>
-    <li>Deleting the app and its folder in <em>~/Library/Application Support/Speedate</em> removes everything
-      Speedate stored on your Mac. Events already added to your calendar stay there until you delete them.</li>
+    <li>To remove everything Speedate stored on your Mac: sign out in Settings first (this also removes the sign-in
+      from your Keychain), then delete the app, the folder <em>~/Library/Application Support/Speedate</em>, and the
+      preferences file <em>~/Library/Preferences/dev.speedate.Speedate.plist</em>. Events already added to your
+      calendar stay there until you delete them.</li>
   </ul>
 
   <h2>Changes and contact</h2>
