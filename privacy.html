@@ -9,7 +9,7 @@
 <body>
 <main>
   <h1>Privacy policy</h1>
-  <p class="muted">Speedate · Effective December 1, 2026 · Updated December 2, 2026 (/move and /delete: calendars you can edit)</p>
+  <p class="muted">Speedate · Effective December 1, 2026 · Updated December 2, 2026 (/move and /delete: Google calendars you own)</p>
 
   <p>Speedate is a Mac app that adds events you type, or capture from your screen, to your calendar. It has no server, no accounts of its own,
   no analytics and no advertising. This page explains exactly what it touches.</p>
@@ -47,9 +47,8 @@
   guests they have and whether they repeat.</p>
   <ul>
     <li><strong>Apple Calendar:</strong> read on your Mac through macOS’s Calendar, from the calendars you can change.</li>
-    <li><strong>Google Calendar:</strong> fetched from Google’s Calendar API, from the calendars you can edit
-      (view-only ones are left out). Speedate also reads which of them are yours, to warn you before changing an
-      event on someone else’s calendar.</li>
+    <li><strong>Google Calendar:</strong> fetched from Google’s Calendar API, from the calendars you own (calendars shared
+      with you are never read).</li>
     <li>They’re read only while you type a command, kept in memory only, and forgotten when the popup closes.
       Nothing about them is written to disk or sent anywhere else.</li>
     <li>Only the event you pick and confirm is changed: moved to the new time, or deleted. For a repeating event, only that
