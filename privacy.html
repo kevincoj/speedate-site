@@ -9,7 +9,7 @@
 <body>
 <main>
   <h1>Privacy policy</h1>
-  <p class="muted">Speedate · Effective December 1, 2026 · Updated December 1, 2026 (screen capture, duplicate check)</p>
+  <p class="muted">Speedate · Effective December 1, 2026 · Updated December 2, 2026 (finding, moving and deleting events with /move and /delete)</p>
 
   <p>Speedate is a Mac app that adds events you type, or capture from your screen, to your calendar. It has no server, no accounts of its own,
   no analytics and no advertising. This page explains exactly what it touches.</p>
@@ -39,12 +39,30 @@
     <li><strong>Apple Calendar:</strong> the same details are saved through macOS’s Calendar, which syncs them however
       you’ve set it up (for example to iCloud).</li>
   </ul>
-  <p>Nothing is sent to the developer or to anyone else. Speedate doesn’t read, copy or keep your existing events.</p>
+  <p>Nothing is sent to the developer or to anyone else.</p>
+
+  <h2>Finding, moving and deleting events (/move, /delete)</h2>
+  <p>When you type <strong>/move</strong> or <strong>/delete</strong> in quick-add, Speedate reads your upcoming events
+  (the next 60 days, or the day you name) so you can pick one: their titles, times, places, notes, calendars, how many
+  guests they have and whether they repeat.</p>
+  <ul>
+    <li><strong>Apple Calendar:</strong> read on your Mac through macOS’s Calendar, from the calendars you can change.</li>
+    <li><strong>Google Calendar:</strong> fetched from Google’s Calendar API, from the calendars you own.</li>
+    <li>They’re read only while you type a command, kept in memory only, and forgotten when the popup closes.
+      Nothing about them is written to disk or sent anywhere else.</li>
+    <li>Only the event you pick and confirm is changed: moved to the new time, or deleted. For a repeating event, only that
+      one occurrence. Guests are never notified by Speedate (for Google, Speedate asks Google not to send updates;
+      Apple Calendar events with guests are left for you to change in Calendar).</li>
+    <li>Undo puts it back. After a delete, an “Undo delete” item stays in Speedate’s menu for 10 minutes, kept in memory only.</li>
+    <li>The menu’s <strong>Recently added</strong> list (the last 5 events Speedate added or moved) is kept in memory only
+      and is gone when Speedate quits.</li>
+  </ul>
 
   <h2>Google user data</h2>
   <p>Speedate requests two Google permissions: <em>see the list of calendars you’re subscribed to</em> and
   <em>view and edit events on calendars you own</em>. They’re used only to show your calendars in Settings, add
-  the events you confirm, and delete an event when you click Undo right after adding it.</p>
+  the events you confirm, delete an event when you click Undo right after adding it, and, when you type /move or
+  /delete, find your upcoming events and move or delete the one you pick.</p>
   <p>Speedate’s use and transfer of information received from Google APIs adheres to the
   <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>,
   including the Limited Use requirements. Google user data is not sold, not used for advertising, not used to train
