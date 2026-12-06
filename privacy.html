@@ -9,7 +9,7 @@
 <body>
 <main>
   <h1>Privacy policy</h1>
-  <p class="muted">Speedate · Effective December 1, 2026 · Updated December 3, 2026 (repeating events)</p>
+  <p class="muted">Speedate · Effective December 1, 2026 · Updated December 6, 2026 (History)</p>
 
   <p>Speedate is a Mac app that adds events you type, or capture from your screen, to your calendar. It has no server, no accounts of its own,
   no analytics and no advertising. This page explains exactly what it touches.</p>
@@ -22,6 +22,10 @@
     <li><strong>A record of events already added</strong>, so capturing the same thing twice doesn’t add it twice.
       Only a scrambled fingerprint of each event’s title, start time and calendar is kept, not the event itself;
       Undo removes it.</li>
+    <li><strong>History</strong> (menu → History…): for 60 days, a list of what Speedate added, moved or deleted for
+      you (each event’s title, date and time, place and calendar, and the first line of what you captured or typed), so
+      “Undo this batch” can still undo it days later. It’s kept in a file in your Mac user account, never sent anywhere,
+      and anything older than 60 days is deleted.</li>
     <li><strong>Events waiting to be sent</strong> (for example while you’re offline) are kept in a file in your
       Mac user account until they’re sent, or until you discard them.</li>
     <li><strong>Your settings</strong> (which calendar to use, your shortcuts, and the email of the signed-in Google
@@ -54,7 +58,7 @@
     <li>Only the event you pick and confirm is changed: moved to the new time, or deleted. For a repeating event, only that
       one occurrence. Guests are never notified by Speedate (for Google, Speedate asks Google not to send updates;
       Apple Calendar events with guests are left for you to change in Calendar).</li>
-    <li>Undo puts it back. After a delete, an “Undo delete” item stays in Speedate’s menu for 10 minutes, kept in memory only.</li>
+    <li>Undo puts it back, from the bubble right away or from History for 60 days (see above).</li>
     <li>The menu’s <strong>Recently added</strong> list (the last 5 events Speedate added or moved) is kept in memory only
       and is gone when Speedate quits.</li>
   </ul>
@@ -62,8 +66,9 @@
   <h2>Google user data</h2>
   <p>Speedate requests two Google permissions: <em>see the list of calendars you’re subscribed to</em> and
   <em>view and edit events on calendars you own</em>. They’re used only to show your calendars in Settings, add
-  the events you confirm, delete an event when you click Undo right after adding it, and, when you type /move or
-  /delete, find your upcoming events and move or delete the one you pick.</p>
+  the events you confirm, delete an event when you click Undo after adding it, and, when you type /move or
+  /delete, find your upcoming events and move or delete the one you pick. When you click “Undo this batch” in History,
+  Speedate looks up just those events, to check whether you changed them since, before undoing.</p>
   <p>Speedate’s use and transfer of information received from Google APIs adheres to the
   <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>,
   including the Limited Use requirements. Google user data is not sold, not used for advertising, not used to train
